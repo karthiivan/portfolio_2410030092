@@ -1,0 +1,21 @@
+#header{
+    background-color: grey;
+    height: 100px;
+    text-align: center;
+     font-size: 35px;
+     font-style: normal;
+     color: azure;
+     padding: 1rem;
+    
+}
+#mee{
+     width: 300px;         /* Sets a fixed width */
+  padding: 15px;        /* Increases space inside, making it taller and wider */
+  font-size: 16px;
+}
+#foot{
+    background-color: grey;
+    height: 60px;
+    text-align: center;
+
+}
